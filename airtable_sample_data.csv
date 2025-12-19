@@ -1,0 +1,3 @@
+CT Number,Invoice Number,Invoice Date,Invoice Total,Filename,Page Number,Calculated Code,MOT,Office,Direction,Run ID,Workflow ID
+CT640399,5786786,01/07/2025,4700,CT640399.pdf,1,12345,LCL,New York,IMPORT,6944c020e51fdf5c625eb532,69449443459edeea6db0ce30
+CT640400,5786787,01/08/2025,5200,CT640400.pdf,1,12346,FCL,Los Angeles,EXPORT,6944c020e51fdf5c625eb533,69449443459edeea6db0ce31
